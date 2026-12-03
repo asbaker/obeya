@@ -1,6 +1,6 @@
 {
   "name": "obeya",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "A local-only shared Excalidraw canvas for a person and an AI agent, driven by a JSON CLI. Not an official Excalidraw project.",
   "license": "MIT",
   "repository": {
@@ -24,7 +24,7 @@
     "CHANGELOG.md"
   ],
   "obeya": {
-    "headline": "Markdown docs you both edit, sketch/clean/hifi looks, numbered pins, new fonts, update notices"
+    "headline": "Wait on several frames at once, Cmd/Ctrl+click links into a new tab"
   },
   "engines": {
     "node": ">=22.20"

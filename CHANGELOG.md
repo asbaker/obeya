@@ -2,6 +2,20 @@
 
 What changed in each release of obeya. Versions follow [semver](https://semver.org); while obeya is 0.x, a minor release can change what a command prints, and says so under **Changed**.
 
+## [0.4.0] - 2026-12-02
+
+Asking on several frames at once, and links that open where you want them. Update both: `npm update -g obeya` and `npx skills update obeya`.
+
+### Added
+
+- `obeya wait <page> --frame a,b,c` outlines every frame listed, e.g. one frame per decision in a round; before, it took one frame. When several waits are open on a page, all their frames are outlined.
+- Cmd/Ctrl+click on a canvas link (to a page, an element or a doc) opens it in a new browser tab and leaves this one where it is: on the link icon, in the link popup and while presenting. A link made on another port opens on this server.
+
+### Fixed
+
+- The wait outlines trailed the drawing by a step while you panned or zoomed; they now move with the view.
+- The page button counted only drawings, so with `.md` docs in the folder it showed fewer pages than the picker it opens. Both now count drawings and docs.
+
 ## [0.3.0] - 2026-11-17
 
 Drawings that look the part, and docs beside them. Your agent picks a look for who it's for, pins numbered review notes, uses new fonts, and writes Markdown docs you can edit in the tab. obeya now also tells you when a newer version is out. Update both: `npm update -g obeya` and `npx skills update obeya`.
@@ -89,6 +103,7 @@ First release.
 - New and delete pages from the browser. Files changed on disk show up without a reload. Tabs reconnect after a server restart.
 - The skill (`npx skills add asbaker/obeya`), `obeya --skill`, and an `INSTALL.md` an agent can follow.
 
+[0.4.0]: https://github.com/asbaker/obeya/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/asbaker/obeya/compare/v0.2.1...v0.3.0
 [0.2.1]: https://github.com/asbaker/obeya/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/asbaker/obeya/compare/v0.1.0...v0.2.0
